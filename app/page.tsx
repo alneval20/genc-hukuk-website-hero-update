@@ -18,15 +18,16 @@ export default function HomePage() {
   return (
     <>
       <section className="hero-bg relative overflow-hidden pb-20 pt-32 md:pb-24 md:pt-40">
+        <div className="hero-scale-layer" aria-hidden="true" />
         <div
-          className="absolute inset-0 bg-[linear-gradient(90deg,rgba(0,0,0,0.34)_0%,rgba(0,0,0,0.14)_42%,transparent_76%)]"
+          className="absolute inset-0 z-[3] bg-[linear-gradient(90deg,rgba(0,0,0,0.44)_0%,rgba(0,0,0,0.2)_43%,transparent_78%)]"
           aria-hidden="true"
         />
         <div
-          className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#fbfaf7] via-[rgba(251,250,247,0.22)] to-transparent"
+          className="absolute inset-x-0 bottom-0 z-[4] h-32 bg-gradient-to-t from-[#fcfcfb] via-[rgba(252,252,251,0.34)] to-transparent"
           aria-hidden="true"
         />
-        <div className="container-premium relative flex items-center">
+        <div className="container-premium relative z-10 flex items-center">
           <div className="max-w-3xl animate-fade-up">
             <p className="text-xs font-semibold uppercase tracking-[0.34em] text-champagne drop-shadow-[0_2px_18px_rgba(0,0,0,0.9)]">
               Genç Hukuk | İstanbul
@@ -152,7 +153,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="bg-[linear-gradient(180deg,#fbfaf7_0%,#f7f4ee_100%)] py-16">
+      <section className="bg-[#fcfcfb] py-16">
         <div className="container-premium flex flex-col gap-6 border-y border-champagne/25 py-8 md:flex-row md:items-center md:justify-between">
           <p className="max-w-2xl font-serif-display text-3xl font-semibold text-ink">
             Ön görüşme için iletişim formunu doldurabilir veya doğrudan arayabilirsiniz.

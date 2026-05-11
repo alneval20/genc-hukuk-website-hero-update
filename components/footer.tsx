@@ -5,7 +5,7 @@ import { Logo } from "@/components/logo";
 
 export function Footer() {
   return (
-    <footer className="border-t border-champagne/24 bg-[linear-gradient(180deg,#17120b_0%,#070706_24%,#050505_100%)] pb-28 pt-20 md:pb-16 md:pt-24">
+    <footer className="border-t border-champagne/18 bg-[linear-gradient(180deg,#111_0%,#070707_18%,#050505_100%)] pb-28 pt-20 md:pb-16 md:pt-24">
       <div className="container-premium">
         <div className="grid items-start gap-12 md:grid-cols-2 lg:grid-cols-[1.22fr_.72fr_.92fr_1.22fr] lg:gap-14">
           <div>

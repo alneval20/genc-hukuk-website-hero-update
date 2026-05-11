@@ -24,16 +24,21 @@ export default function AboutPage() {
             title="Güven veren, ölçülü ve dosya odaklı hukuk hizmeti"
             description="Genç Hukuk; bireysel ve kurumsal müvekkillerine hukukun farklı alanlarında danışmanlık ve dava takibi hizmeti verir. Sigorta hukuku ve icra hukuku alanlarıyla özellikle Av. Doğukan Genç ilgilenmektedir. Diğer hukuk alanlarında Av. Arb. Bulut Genç ve gerektiğinde alanında uzman avukat çalışma arkadaşları destek sağlamaktadır."
           />
-          <div className="premium-card p-8">
+          <div className="premium-card p-8 lg:mr-14 xl:mr-16">
             <p className="text-sm leading-8 text-white/66">
               Ofisin çalışma yaklaşımı; gerçekçi hukuki değerlendirme, düzenli iletişim, belge ve süre yönetimi,
               müvekkilin süreç boyunca bilgilendirilmesi ve her dosyanın kendi şartları içinde ele alınması üzerine
               kuruludur.
             </p>
-            <div className="mt-8 grid gap-4 sm:grid-cols-3">
+            <div className="mt-8 grid gap-4 sm:grid-cols-2">
               {["2023", "İstanbul", "Danışmanlık & Arabuluculuk"].map((item) => (
-                <div key={item} className="border border-champagne/18 p-4 text-center">
-                  <span className="font-serif-display text-3xl font-semibold text-champagne">{item}</span>
+                <div
+                  key={item}
+                  className="flex min-h-24 items-center justify-center border border-champagne/25 px-4 py-5 text-center sm:last:col-span-2"
+                >
+                  <span className="max-w-[20rem] text-balance font-serif-display text-2xl font-semibold leading-tight text-champagne md:text-3xl">
+                    {item}
+                  </span>
                 </div>
               ))}
             </div>
